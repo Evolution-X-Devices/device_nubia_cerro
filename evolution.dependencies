@@ -1,0 +1,25 @@
+[
+  {
+    "repository": "device_nubia_sm8650-common",
+    "target_path": "device/nubia/sm8650-common",
+    "branch": "cnb"
+  },
+  {
+    "repository": "nukisystems/proprietary_vendor_nubia_cerro",
+    "target_path": "vendor/nubia/cerro",
+    "remote": "gitlab",
+    "branch": "cnb"
+  },
+    {
+    "repository": "nukisystems/packages_apps_NubiaParts",
+    "target_path": "packages/apps/NubiaParts",
+    "remote": "github-non-los",
+    "branch": "lineage-23.1"
+  },
+  {
+    "repository": "NullDebris/hardware_dolby",
+    "target_path": "hardware/dolby",
+    "remote": "github-non-los",
+    "branch": "lunaris"
+  }
+]
